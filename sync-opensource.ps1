@@ -1,4 +1,4 @@
-# MirrorSpeed VPN — 开源镜像同步脚本
+﻿# MirrorSpeed VPN — 开源镜像同步脚本
 #
 # 把 monorepo 的 client/ 导出为公开仓库 mirrorspeed-client 的新 commit。
 # 公开仓库 = git archive 导出 + opensource-overlay/ 覆盖层 - 排除清单。
@@ -49,11 +49,13 @@ try {
     $PUBDIR = Join-Path $WORK 'public'
     New-Item -ItemType Directory -Path $EXPORT -Force | Out-Null
 
-    Step "git archive 导出 client/ (HEAD)"
-    # tar.exe (bsdtar) 随 Windows 10+ 自带，支持从 stdin 解包
-    git archive HEAD client/ | tar -x -C $EXPORT
-    $SRC = Join-Path $EXPORT 'client'
+    Step "导出 client/ (HEAD，经本地浅克隆，避开 tar 兼容性问题)"
+    $MONO = Join-Path $WORK 'mono'
+    git clone --quiet --depth 1 --no-hardlinks -c core.eol=lf -c core.autocrlf=false ("file:///" + $REPO_ROOT.Replace([char]92, "/")) $MONO
+    $SRC = Join-Path $MONO 'client'
     if (-not (Test-Path $SRC)) { throw "export failed: $SRC missing" }
+    # 浅克隆是 HEAD 快照——直接拿 working tree，扔掉它的 .git
+    Remove-Item -Recurse -Force (Join-Path $MONO '.git') -ErrorAction SilentlyContinue
 
     # --- 应用排除清单 -----------------------------------------------------------
     foreach ($ex in $EXCLUDE) {
