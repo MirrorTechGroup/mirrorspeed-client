@@ -1,0 +1,38 @@
+# Secrets & signing — NEVER commit these
+.release-secrets.local
+.env
+*.jks
+*.keystore
+key.properties
+local.properties
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+.pub/
+
+# Android
+android/app/debug
+android/app/profile
+android/app/release
+*.iml
+.gradle/
+local.properties
+
+# iOS/macOS
+Pods/
+*.xcworkspace/xcuserdata/
+xcuserdata/
+DerivedData/
+
+# Windows
+windows/flutter/ephemeral/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store

@@ -1,0 +1,103 @@
+name: mirrorspeed_vpn
+description: MirrorSpeed VPN — 高速全球加速
+version: 3.1.2+145
+publish_to: none
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # ── AmneziaWG (drop-in replacement for wireguard_flutter) ───
+  # （已移除 amneziawg_flutter —— 纯 sing-box 客户端，优质+免费统一走 sing-box。
+  #   服务端仍为老客户端保留 AWG，见 docs/singbox-migration.md）
+
+  # ── sing-box 引擎（优质 + 免费机场节点统一用）───────────────────────
+  # 自建原生插件，走 libbox；与 AmneziaWG 各自独立，同一时刻只跑一条隧道。
+  singbox_flutter:
+    path: packages/singbox_flutter
+
+  # ── Supabase ─────────────────────────────────────────────────
+  supabase_flutter: ^2.8.0
+
+  # ── State management ─────────────────────────────────────────
+  provider: ^6.1.2
+
+  # ── Storage ──────────────────────────────────────────────────
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.3.2
+  # 用于试用状态的「强制落盘」持久化（强杀也不丢）
+  path_provider: ^2.1.4
+
+  # ── HTTP ─────────────────────────────────────────────────────
+  http: ^1.2.2
+
+  # ── YAML（解析共享节点精选清单 clash_top50.yaml）──────────────
+  yaml: ^3.1.2
+
+  # ── Navigation ───────────────────────────────────────────────
+  go_router: ^14.2.0
+
+  # ── Crypto (for wstunnel v9 JWT generation) ──────────────────
+  crypto: ^3.0.3
+
+  # ── Device info ──────────────────────────────────────────────
+  device_info_plus: ^12.4.0
+
+  # ── Deep links / OAuth callback ──────────────────────────────
+  app_links: ^6.3.0
+
+  # ── UI ───────────────────────────────────────────────────────
+  url_launcher: ^6.3.0
+  flutter_svg: ^2.0.10+1
+  lottie: ^3.1.2
+
+  # ── 广告（AdMob：开屏 + 激励视频；仅 Android/iOS，Windows 不构建）──
+  google_mobile_ads: ^5.3.1
+
+  # ── 系统分享（邀请好友：复制/微信/WhatsApp 等）──
+  share_plus: ^10.1.2
+
+  # ── 分应用代理（智能模式黑白名单：枚举已安装 App）──
+  installed_apps: ^1.4.0
+  # iOS 广告 ATT 授权（个性化广告前必须征得「允许跟踪」）
+  app_tracking_transparency: ^2.0.7
+  in_app_purchase: ^3.3.1
+  # 连接前判断是否有可用网络(WiFi/移动数据)——网卡探测在安卓不可靠(残留 rmnet/dummy)。
+  connectivity_plus: ^6.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+
+# 启动图标生成：dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: false   # 无 Mac/Xcode，暂不生成 iOS 图标（以后上 iOS 再开）
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "assets/icon/app_icon_bg.png"
+  adaptive_icon_foreground: "assets/icon/app_icon_fg.png"
+  remove_alpha_ios: true
+  windows:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+    icon_size: 256
+
+flutter:
+  uses-material-design: true
+  # iOS/macOS 只用 CocoaPods：google_mobile_ads 仍是 CocoaPods 插件，而它依赖的
+  # webview_flutter_wkwebview 已迁到 SPM，两者混用 Flutter 会拒绝 pod install。
+  # 仅影响 Apple 平台构建，Android/Windows 无关。
+  config:
+    enable-swift-package-manager: false
+  assets:
+    - assets/routes/
+    - assets/icon/
+    - assets/flags/

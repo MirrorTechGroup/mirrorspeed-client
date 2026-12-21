@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 免费节点订阅源走明文 http，且源主机会按需在**裸 IP 之间轮换**（域名常被
+     ICP 备案拦截，只能走裸 IP）。为让后端(app_config.free_sub)轮换到任意新 IP/
+     主机都无需重新发版，这里全局放行明文。App 自身 API 调用都用写死的 https URL，
+     不受影响；只有公开的免费节点订阅拉取走明文，内容非机密、连上后另有校验。 -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true"/>
+</network-security-config>
