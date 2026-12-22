@@ -63,7 +63,7 @@ GNU GPLv3 — voir [LICENSE](LICENSE). Toute œuvre dérivée de ce code doit é
 
 Le backend VPN ne conserve ni historique de navigation, ni destinations de trafic, ni requêtes DNS, ni IP de connexion. Politique de confidentialité : https://www.mirrorspeed.com/privacy, aperçu sécurité : https://www.mirrorspeed.com/security.
 
-Pour signaler une vulnérabilité, écrivez à mirrorspeed@mirrorquant.com plutôt que d'ouvrir un issue public.
+Pour signaler une vulnérabilité, utilisez https://www.mirrorspeed.com/support plutôt que d'ouvrir un issue public.
 
 ## Contribuer
 

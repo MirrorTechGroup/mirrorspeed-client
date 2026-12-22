@@ -63,7 +63,7 @@ GNU GPLv3——见 [LICENSE](LICENSE)。基于本代码的衍生作品必须以�
 
 VPN 后端不记录浏览历史、访问目标、DNS 查询或连接 IP。隐私政策见 https://www.mirrorspeed.com/privacy，安全概述见 https://www.mirrorspeed.com/security。
 
-报告安全漏洞请邮件 mirrorspeed@mirrorquant.com，勿开公开 issue。
+报告安全漏洞请通过 https://www.mirrorspeed.com/support 提交，勿开公开 issue。
 
 ## 参与贡献
 

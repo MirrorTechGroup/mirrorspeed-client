@@ -63,7 +63,7 @@ GNU GPLv3 — see [LICENSE](LICENSE). If you build on this code, your derivative
 
 The VPN backend keeps no browsing history, traffic destinations, DNS queries or connection IPs. See the privacy policy at https://www.mirrorspeed.com/privacy and the security overview at https://www.mirrorspeed.com/security.
 
-To report a vulnerability, email mirrorspeed@mirrorquant.com instead of opening a public issue.
+To report a vulnerability, use https://www.mirrorspeed.com/support instead of opening a public issue.
 
 ## Contributing
 

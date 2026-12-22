@@ -63,7 +63,7 @@ GNU GPLv3 — см. [LICENSE](LICENSE). Производные работы на
 
 Бэкенд VPN не хранит историю посещений, адреса трафика, DNS-запросы и IP подключений. Политика приватности: https://www.mirrorspeed.com/privacy, обзор безопасности: https://www.mirrorspeed.com/security.
 
-Об уязвимостях пишите на mirrorspeed@mirrorquant.com, а не в публичные issue.
+Об уязвимостях сообщайте через https://www.mirrorspeed.com/support, а не в публичные issue.
 
 ## Участие в разработке
 

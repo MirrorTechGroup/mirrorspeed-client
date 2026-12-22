@@ -77,7 +77,7 @@ GNU GPLv3 — به [LICENSE](LICENSE) مراجعه کنید. اگر روی ای�
 
 بک‌اند VPN هیچ تاریخچهٔ مرور، مقصد ترافیک، کوئری DNS یا IP اتصال را نگه نمی‌دارد. سیاست حریم خصوصی: https://www.mirrorspeed.com/privacy و نمای کلی امنیت: https://www.mirrorspeed.com/security.
 
-برای گزارش آسیب‌پذیری به mirrorspeed@mirrorquant.com ایمیل بزنید و issue عمومی باز نکنید.
+برای گزارش آسیب‌پذیری از https://www.mirrorspeed.com/support استفاده کنید و issue عمومی باز نکنید.
 
 ## مشارکت
 
