@@ -1,5 +1,7 @@
 # MirrorSpeed VPN Client
 
+**English** | [简体中文](README.zh-CN.md)
+
 The official open-source client for **MirrorSpeed VPN** — a VPN and network accelerator for Android, Windows, iOS, macOS and HarmonyOS.
 
 - Website: https://www.mirrorspeed.com
@@ -66,9 +68,3 @@ To report a vulnerability, email mirrorspeed@mirrorquant.com instead of opening 
 ## Contributing
 
 Issues and pull requests are welcome. By contributing you agree your changes are licensed under GPLv3.
-
----
-
-## 中文
-
-MirrorSpeed VPN（镜速加速器）官方开源客户端。Flutter 编写，支持 Android / Windows / iOS / macOS。采用 sing-box 内核分支，优质节点使用 Hysteria2 与 VLESS+Reality 协议，支持分应用代理、智能分流、端口跳跃。构建方式见 [SETUP.md](SETUP.md)。许可证：GPLv3。
