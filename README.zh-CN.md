@@ -1,6 +1,6 @@
 # MirrorSpeed VPN 客户端
 
-[English](README.md) | **简体中文**
+[English](README.md) | **简体中文** | [Русский](README.ru.md) | [Español](README.es.md) | [Français](README.fr.md) | [فارسی](README.fa.md)
 
 **MirrorSpeed VPN（镜速加速器）** 官方开源客户端——支持 Android、Windows、iOS、macOS 及 HarmonyOS 的 VPN/网络加速应用。
 

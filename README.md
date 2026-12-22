@@ -1,6 +1,6 @@
 # MirrorSpeed VPN Client
 
-**English** | [简体中文](README.zh-CN.md)
+**English** | [简体中文](README.zh-CN.md) | [Русский](README.ru.md) | [Español](README.es.md) | [Français](README.fr.md) | [فارسی](README.fa.md)
 
 The official open-source client for **MirrorSpeed VPN** — a VPN and network accelerator for Android, Windows, iOS, macOS and HarmonyOS.
 
